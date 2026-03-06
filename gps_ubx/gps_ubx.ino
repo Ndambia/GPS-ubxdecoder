@@ -75,6 +75,7 @@ void decodeUBXMessage() {
   }
   
   // NAV-SOL: Navigation Solution
+    //Decode byte
   else if (ubxClass == 0x01 && ubxID == 0x06 && ubxPayloadLen == 52) {
     uint8_t gpsFix = ubxPayload[10];
     uint8_t numSV = ubxPayload[47];
